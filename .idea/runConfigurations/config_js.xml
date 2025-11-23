@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="config.js" type="Java Scratch" editBeforeRun="true" focusToolWindowBeforeRun="true" singleton="true">
+    <option name="INCLUDE_PROVIDED_SCOPE" value="true" />
+    <module name="Learn2code-app" />
+    <shortenClasspath name="NONE" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
